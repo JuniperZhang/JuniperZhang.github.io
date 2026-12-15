@@ -105,3 +105,13 @@ In **trustworthy health AI**, I study when the conclusions of statistical models
 <a class="more-link" href="{{ '/projects/' | relative_url }}">All projects →</a>
 </section>
 {% endif %}
+
+<section class="block fade-in-section" markdown="0">
+<h2>Hobbies</h2>
+<div class="pill-row">
+  <span class="tag">Planting</span>
+  <span class="tag">Hiking</span>
+  <span class="tag">Cycling</span>
+  <span class="tag">Tennis</span>
+</div>
+</section>
