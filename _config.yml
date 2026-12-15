@@ -1,36 +1,37 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
-title: "Professor of Physics"
-institution: "California Institute of Technology"
-email: richard@university.edu
-photo: headshot.jpg  # place your photo in images/
+name: "Shaohui Zhang"
+title: "Research Assistant"
+institution: "Johns Hopkins University"
+email: shaohui.zhang@pennmedicine.upenn.edu
+photo: me.jpg
+tagline: ""   # optional one-sentence line under your name; leave empty to hide
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
-  researchgate: "https://www.researchgate.net/"
+  google_scholar: ""
+  github: "https://github.com/JuniperZhang"
+  researchgate: ""
   orcid: ""
   twitter: ""
   linkedin: ""
-  cv: ""  # e.g., "papers/cv.pdf"
+  cv: ""  # e.g. "papers/cv.pdf" once a public CV is ready
 
 # ============================================================
 # STEP 3: Site Settings
 # ============================================================
-accent_color: "#1a7a6d"      # theme color; light and dark variants are derived automatically
+accent_color: "#3e5c76"      # theme color; light and dark variants are derived automatically
 dark_mode: true              # set to false to disable dark mode entirely
 math: false                  # true loads MathJax on every page; or add `math: true` to individual pages
-description: "Academic webpage of Dr. Richard Feynman"
+description: "Personal academic website of Shaohui Zhang"
 
 # When deploying with the included GitHub Actions workflow these are filled
 # in automatically from your Pages settings (user site, project site, or
 # custom domain). Set them only if you host the site somewhere else.
-url: ""
+url: "https://juniperzhang.github.io"
 baseurl: ""
 
 # Analytics -- fill in whichever service you use; leave the rest blank.
@@ -47,14 +48,8 @@ analytics:
 # Each name is a page in _pages/. Add `label: Papers` to change the
 # navbar text without changing the URL.
 nav_pages:
-  - name: about
   - name: publications
-  - name: talks
-  - name: research
-  - name: software
-  - name: team
-  - name: teaching
-  - name: blog
+  - name: projects
 
 # ============================================================
 # STEP 5: Publications (assets/ref.bib)
@@ -62,8 +57,8 @@ nav_pages:
 # Your name is bolded in the publication list. Write it exactly as it
 # appears in the rendered list ("Last, F. M."); list the longest form first.
 scholar:
-  last_name: Feynman
-  first_name: ["R. P.", "R."]
+  last_name: Zhang
+  first_name: ["S."]
   style: citesty
   locale: en
   source: /assets/
@@ -77,7 +72,7 @@ scholar:
   bibliography_list_attributes:
     reversed: "reversed"
   # Template-only fields, kept out of the copyable BibTeX
-  bibtex_skip_fields: [abstract, month_numeric, file, selected, code, slides, video, poster, data]
+  bibtex_skip_fields: [abstract, month_numeric, file, selected, code, slides, video, poster, data, demo, paper]
 
 # ============================================================
 # Advanced Settings (you probably don't need to change these)

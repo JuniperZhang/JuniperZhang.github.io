@@ -1,0 +1,17 @@
+# Projects, most important first. Shown on /projects/; the ones with
+# `featured: true` also appear on the home page.
+# Ongoing work: titles only, no methods or results, until the PI agrees.
+#
+# Fields:
+#   title        project name
+#   status       optional, e.g. "Ongoing" (shown next to the title)
+#   meta, summary, tags, links   optional; leave out for unpublished work
+#   featured     true to show on the home page
+
+- title: "Statistical Reasoning in Trial Protocols"
+  status: "Ongoing"
+  featured: true
+
+- title: "ASD Overdiagnosis Prediction"
+  status: "Ongoing"
+  featured: true

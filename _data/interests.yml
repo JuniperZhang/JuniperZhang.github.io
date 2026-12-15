@@ -1,0 +1,5 @@
+# Research interests, shown on the home page as groups of tags.
+- group: "Discovery"
+  items: ["Agentic AI for medical imaging and clinical text", "Biomarker discovery"]
+- group: "Trustworthy Health AI"
+  items: ["Causal reasoning", "Evaluation of medical AI and LLMs"]

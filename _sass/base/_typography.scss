@@ -15,8 +15,8 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', serif;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   color: var(--text-primary);
   margin-top: var(--space-10);
   margin-bottom: var(--space-4);
@@ -24,18 +24,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 // Page titles are h1; section headings h2. Both share the accent underline.
-h1, h2 {
-  font-size: 1.875rem;
-  &::after {
-    content: '';
-    display: block;
-    width: 2rem;
-    height: 2px;
-    background-color: var(--accent);
-    margin-top: var(--space-3);
-    border-radius: 1px;
-  }
-}
+h1 { font-size: 2.75rem; line-height: 1.1; }
+h2 { font-size: 1.875rem; }
 h3 { font-size: 1.375rem; }
 h4 { font-size: 1.125rem; }
 

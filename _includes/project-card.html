@@ -1,0 +1,10 @@
+{% assign p = include.project %}
+<article class="project-item">
+  <h3>{{ p.title }}{% if p.status %} <span class="status">{{ p.status }}</span>{% endif %}</h3>
+  {% if p.meta %}<p class="project-meta">{{ p.meta }}</p>{% endif %}
+  {% if p.tags %}<p class="eyebrow">{{ p.tags | join: " · " }}</p>{% endif %}
+  {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+  {% if p.links and p.links.size > 0 %}
+  <p class="project-links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }} →</a>{% endfor %}</p>
+  {% endif %}
+</article>

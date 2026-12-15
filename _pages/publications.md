@@ -4,20 +4,18 @@ layout: page
 permalink: /publications/
 ---
 
-# Publications
+<header class="page-head" markdown="0">
+  <p class="eyebrow">Research</p>
+  <h1>Publications</h1>
+</header>
 
-<input type="text" class="pub-search" id="pubSearch" placeholder="Filter by title, author, or year...">
+<div id="pubList">
+{% capture pre %}{% bibliography --query @unpublished %}{% endcapture %}
+{% if pre contains "pub-entry" %}<h2>Preprints</h2>{{ pre }}{% endif %}
 
-<div class="section-card" id="pubList">
-<h2>Preprints</h2>
+{% capture jour %}{% bibliography --query @article %}{% endcapture %}
+{% if jour contains "pub-entry" %}<h2>Journal articles</h2>{{ jour }}{% endif %}
 
-{% bibliography --query @unpublished %}
-
-<h2>Refereed Journal Articles</h2>
-
-{% bibliography --query @article %}
-
-<h2>Refereed Conference Proceedings</h2>
-
-{% bibliography --query @inproceedings %}
+{% capture conf %}{% bibliography --query @inproceedings %}{% endcapture %}
+{% if conf contains "pub-entry" %}<h2>Conference papers</h2>{{ conf }}{% endif %}
 </div>

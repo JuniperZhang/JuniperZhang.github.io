@@ -1,0 +1,22 @@
+# Research experience, newest first. Shown on the home page.
+# Fields: role, org, lab, pi, pi_url (optional), years, detail (one line on what you work on)
+
+- role: "Research Assistant"
+  org: "Johns Hopkins University"
+  pi: "Prof. Zongwei Zhou"
+  pi_url: "https://www.cs.jhu.edu/faculty/zongwei-zhou/"
+  years: "Jul 2026 – present"
+  detail: "Reading CT like a radiologist: agentic discovery of interpretable CT findings."
+
+- role: "Research Assistant"
+  org: "Children's Hospital of Philadelphia"
+  pi: "Profs. [Jing Huang](https://dbei.med.upenn.edu/staff/jing-huang-phd/) and [Rui Feng](https://dbei.med.upenn.edu/staff/rui-feng-phd/)"
+  years: "Jul 2026 – present"
+  detail: "Statistical reasoning of LLMs in clinical-trial protocols; ASD overdiagnosis prediction from EHR."
+
+- role: "Research Assistant"
+  org: "University of Pennsylvania"
+  pi: "Prof. Jing Huang"
+  pi_url: "https://dbei.med.upenn.edu/staff/jing-huang-phd/"
+  years: "Jan 2025 – present"
+  detail: "Spatiotemporal causal effects with spillovers; where GPT-5 fails in real-world diagnosis."

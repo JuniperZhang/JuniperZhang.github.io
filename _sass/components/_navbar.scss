@@ -3,13 +3,13 @@
 // =============================================================
 
 .navbar {
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid transparent;
   padding: var(--space-3) var(--space-4);
   transition: box-shadow var(--transition-base);
   z-index: 1030;
   backdrop-filter: saturate(180%) blur(16px);
   -webkit-backdrop-filter: saturate(180%) blur(16px);
-  background-color: rgba(248, 246, 241, 0.8) !important;
+  background-color: rgba(255, 255, 255, 0.85) !important;
 
   &.scrolled {
     box-shadow: var(--shadow-navbar);
@@ -22,10 +22,10 @@
 
 .navbar-brand {
   font-family: 'Source Serif 4', Georgia, serif;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   color: var(--text-primary) !important;
-  font-size: 1.125rem;
+  font-size: 1.25rem;
 
   img {
     border-radius: 0;
@@ -35,20 +35,20 @@
 
 .nav-link {
   color: var(--text-secondary) !important;
-  font-weight: 500;
-  font-size: 0.8125rem;
+  font-weight: 450;
+  font-size: 0.9375rem;
   padding: var(--space-2) var(--space-3) !important;
   border-radius: var(--radius-sm);
   transition: color var(--transition-fast), background-color var(--transition-fast);
   letter-spacing: 0.02em;
 
   &:hover {
-    color: var(--accent) !important;
-    background-color: var(--accent-light);
+    color: var(--text-primary) !important;
+    background-color: transparent;
   }
 
   &.active {
-    color: var(--accent) !important;
+    color: var(--text-primary) !important;
     position: relative;
 
     &::after {
@@ -130,4 +130,15 @@
     border-top: 1px solid var(--border-color);
     margin-top: var(--space-3);
   }
+}
+
+.nav-pill {
+  border: 1px solid var(--text-primary);
+  border-radius: var(--radius-full);
+  padding: 0.3rem 1rem;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+  &:hover { background-color: var(--text-primary); color: var(--bg-primary); }
 }

@@ -6,6 +6,8 @@
   from _config.yml; the first matching form wins.
 {% endcomment %}
 {% assign ref = reference %}
+{% comment %}The citation style title-cases journal names; keep lowercase brands as written.{% endcomment %}
+{% assign ref = ref | replace: '>Npj ', '>npj ' | replace: ' Npj ', ' npj ' %}
 {% if site.scholar.last_name and site.scholar.first_name %}
   {% assign bolded = false %}
   {% for first in site.scholar.first_name %}
@@ -46,6 +48,8 @@
     {% if has_pdf %}<a href="{{ entry.file | prepend: '/papers/' | relative_url }}" target="_blank" class="btn-pill btn-pdf">PDF</a>{% endif %}
     {% if arxiv_id and arxiv_id != "" %}<a href="https://arxiv.org/abs/{{ arxiv_id }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>{% endif %}
     {% if entry.doi and entry.doi != arxiv_id %}<a href="https://doi.org/{{ entry.doi }}" target="_blank" class="btn-pill btn-doi">DOI</a>{% endif %}
+    {% if entry.paper %}<a href="{{ entry.paper }}" target="_blank" class="btn-pill btn-link">Paper</a>{% endif %}
+    {% if entry.demo %}<a href="{{ entry.demo }}" target="_blank" class="btn-pill btn-pdf">Demo</a>{% endif %}
     {% if entry.url %}<a href="{{ entry.url }}" target="_blank" class="btn-pill btn-link">Link</a>{% endif %}
     {% if entry.code %}<a href="{{ entry.code }}" target="_blank" class="btn-pill btn-code">Code</a>{% endif %}
     {% if entry.slides %}<a href="{{ entry.slides }}" target="_blank" class="btn-pill btn-slides">Slides</a>{% endif %}

@@ -13,20 +13,20 @@
   --on-accent: #ffffff;           // text placed on a solid accent background
 
   // Light mode — warm parchment tones
-  --bg-primary: #f8f6f1;
-  --bg-secondary: #f0ece4;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f6f5;
   --bg-card: #ffffff;
-  --text-primary: #2c2a25;
-  --text-secondary: #5c5850;
-  --text-muted: #6f6a61;
-  --border-color: #e2ded6;
-  --shadow-sm: 0 1px 3px rgba(44, 42, 37, 0.06);
-  --shadow-md: 0 4px 12px rgba(44, 42, 37, 0.08);
-  --shadow-lg: 0 8px 24px rgba(44, 42, 37, 0.1);
-  --shadow-navbar: 0 1px 4px rgba(44, 42, 37, 0.1);
+  --text-primary: #1a1a1a;
+  --text-secondary: #474747;
+  --text-muted: #6b6b6b;
+  --border-color: #e8e8e8;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-navbar: 0 1px 4px rgba(0, 0, 0, 0.1);
 
   // Layout
-  --container-max: 1100px;
+  --container-max: 980px;
   --container-padding: 1.5rem;
 
   // Spacing scale
@@ -44,7 +44,7 @@
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
+  --radius-xl: 1.25rem;
   --radius-full: 9999px;
 
   // Transitions
