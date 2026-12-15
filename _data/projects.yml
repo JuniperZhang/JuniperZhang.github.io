@@ -4,6 +4,7 @@
 #
 # Fields:
 #   title        project name
+#   id           optional anchor (#project-<id>); defaults to the slugified title
 #   status       optional, e.g. "Ongoing" (shown next to the title)
 #   meta, summary, tags, links   optional; leave out for unpublished work
 #   featured     true to show on the home page
@@ -12,6 +13,7 @@
   status: "Ongoing"
   featured: true
 
-- title: "ASD Overdiagnosis Prediction"
+- title: "Agentic EHR Organization and Causal-Role Adjustment: ASD Overdiagnosis Prediction"
+  id: asd-overdiagnosis
   status: "Ongoing"
   featured: true

@@ -229,3 +229,10 @@
   from { background-color: color-mix(in srgb, var(--accent-base) 12%, transparent); }
   to   { background-color: transparent; }
 }
+
+// Placeholder button for a version not yet public (e.g. arXiv pending): no link.
+.btn-pill.is-pending, .btn-pill.is-pending:hover {
+  opacity: 0.45;
+  cursor: default;
+  pointer-events: none;
+}

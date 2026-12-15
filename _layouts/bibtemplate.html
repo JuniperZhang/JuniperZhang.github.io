@@ -47,6 +47,7 @@
   <div class="pub-actions">
     {% if has_pdf %}<a href="{{ entry.file | prepend: '/papers/' | relative_url }}" target="_blank" class="btn-pill btn-pdf">PDF</a>{% endif %}
     {% if arxiv_id and arxiv_id != "" %}<a href="https://arxiv.org/abs/{{ arxiv_id }}" target="_blank" class="btn-pill btn-arxiv">arXiv</a>{% endif %}
+    {% if entry.arxiv_pending %}<span class="btn-pill btn-arxiv is-pending" title="arXiv version coming soon" aria-disabled="true">arXiv (soon)</span>{% endif %}
     {% if entry.doi and entry.doi != arxiv_id %}<a href="https://doi.org/{{ entry.doi }}" target="_blank" class="btn-pill btn-doi">DOI</a>{% endif %}
     {% if entry.paper %}<a href="{{ entry.paper }}" target="_blank" class="btn-pill btn-link">Paper</a>{% endif %}
     {% if entry.demo %}<a href="{{ entry.demo }}" target="_blank" class="btn-pill btn-pdf">Demo</a>{% endif %}
