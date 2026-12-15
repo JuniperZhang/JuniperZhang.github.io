@@ -219,3 +219,13 @@
   a { color: var(--text-secondary); text-decoration: none; &:hover { color: var(--text-primary); } }
   .footer-links { display: flex; gap: var(--space-6); }
 }
+
+// In-page targets linked from About: clear the sticky navbar, briefly highlight.
+.pub-entry, .project-item { scroll-margin-top: 6rem; }
+.pub-entry:target, .project-item:target {
+  animation: target-flash 2s ease-out;
+}
+@keyframes target-flash {
+  from { background-color: color-mix(in srgb, var(--accent-base) 12%, transparent); }
+  to   { background-color: transparent; }
+}

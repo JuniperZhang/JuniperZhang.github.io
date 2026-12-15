@@ -1,5 +1,5 @@
 {% assign p = include.project %}
-<article class="project-item">
+<article class="project-item" id="project-{{ p.title | slugify }}">
   <h3>{{ p.title }}{% if p.status %} <span class="status">{{ p.status }}</span>{% endif %}</h3>
   {% if p.meta %}<p class="project-meta">{{ p.meta }}</p>{% endif %}
   {% if p.tags %}<p class="eyebrow">{{ p.tags | join: " · " }}</p>{% endif %}
