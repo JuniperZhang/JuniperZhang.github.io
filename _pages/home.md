@@ -113,5 +113,6 @@ In **trustworthy health AI**, I study when the conclusions of statistical models
   <span class="tag">Hiking</span>
   <span class="tag">Cycling</span>
   <span class="tag">Tennis</span>
+  <span class="tag">Collecting postcards</span>
 </div>
 </section>
